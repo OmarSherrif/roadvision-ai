@@ -221,3 +221,24 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Datasets
+data/
+datasets/
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+
+# Training outputs
+runs/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# IDE settings
+.vscode/
