@@ -1,0 +1,18 @@
+{
+    "detector": "YOLO11n",
+    "segmenter": "SAM 2 Tiny",
+    "test_images": 88,
+    "confidence_threshold": 0.25,
+    "instance_iou_threshold": 0.5,
+    "mean_mask_iou": 0.5922520745541661,
+    "global_mask_iou": 0.6446966986175913,
+    "mean_dice": 0.6815050906834295,
+    "pixel_precision": 0.8021517945041402,
+    "pixel_recall": 0.7665947766544098,
+    "instance_f1": 0.6592797733577858,
+    "average_latency_seconds": 0.3366596491022991,
+    "estimated_fps": 2.9703589446091736,
+    "missed_images": 9,
+    "false_alarm_images": 1,
+    "correct_empty_images": 1
+}
